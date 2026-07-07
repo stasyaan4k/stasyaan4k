@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/stasyaan4k">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6C63FF&center=true&vCenter=true&width=435&lines=C%2B%2B+%7C+Java+%7C+C%23+Developer;Always+learning+new+things;Building+cool+projects" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6C63FF&center=true&vCenter=true&width=435&lines=C%2B%2B+%7C+Java+%7C+C%23+Developer;Always+learning+new+things" alt="Typing SVG" />
   </a>
 </p>
 
@@ -44,15 +44,12 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📬 Open for Cooperation
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=stasyaan4k&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stasyaan4k&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=stasyaan4k&theme=tokyonight&hide_border=true" />
+  <a href="https://t.me/f1ndy0rs3lf">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
 </p>
 
 ---
